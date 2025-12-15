@@ -1,0 +1,506 @@
+<% content_for :title, "Babushka Phone — Звони в Россию из любого браузера" %>
+
+<!-- Hero Section: Oneliner -->
+<div class="w-full">
+  <!-- Navigation -->
+  <nav class="fixed top-0 left-0 right-0 bg-white/80 backdrop-blur-md z-50 border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="text-2xl">📞</span>
+        <span class="font-bold text-xl text-gray-900">Babushka Phone</span>
+      </div>
+      <div class="hidden md:flex items-center gap-8 text-sm text-gray-600">
+        <a href="#features" class="hover:text-indigo-600 transition">Возможности</a>
+        <a href="#pricing" class="hover:text-indigo-600 transition">Цены</a>
+        <a href="#faq" class="hover:text-indigo-600 transition">FAQ</a>
+      </div>
+      <a href="#try" class="bg-indigo-600 text-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">
+        Попробовать бесплатно
+      </a>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="pt-32 pb-20 px-6 bg-gradient-to-b from-indigo-50 via-white to-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <!-- Oneliner: Что + Core Job + ценность -->
+      <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-6">
+        Звони в Россию<br class="hidden md:block"> <span class="text-indigo-600">из любой точки мира</span>
+      </h1>
+
+      <!-- Core Job + ценность + фичи -->
+      <p class="text-xl md:text-2xl text-gray-600 mb-8 max-w-2xl mx-auto">
+        Браузерный телефон для эмигрантов: звонки в банки, SMS-коды для 2FA и разговоры с семьёй — без российской SIM-карты
+      </p>
+
+      <!-- Micro Jobs -->
+      <div class="flex flex-wrap justify-center gap-3 mb-10">
+        <span class="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm border border-gray-100">
+          📱 Звонки на любые номера РФ
+        </span>
+        <span class="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm border border-gray-100">
+          💬 Получай SMS-коды банков
+        </span>
+        <span class="bg-white px-4 py-2 rounded-full text-sm text-gray-700 shadow-sm border border-gray-100">
+          👵 Связь с семьёй на стационарный
+        </span>
+      </div>
+
+      <!-- CTA: Выполнить первую Micro Job -->
+      <div id="try" class="bg-white rounded-2xl shadow-2xl shadow-indigo-100 p-8 max-w-xl mx-auto border border-gray-100">
+        <p class="text-sm text-indigo-600 font-medium mb-3">5 минут бесплатно — без регистрации</p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input
+            type="tel"
+            placeholder="+7 (___) ___-__-__"
+            class="flex-1 px-5 py-4 rounded-xl border border-gray-200 text-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+          >
+          <button class="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-indigo-700 transition shadow-lg shadow-indigo-200 whitespace-nowrap">
+            Позвонить сейчас
+          </button>
+        </div>
+        <p class="text-xs text-gray-500 mt-4">Работает в Chrome, Safari, Firefox. Ничего устанавливать не нужно.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Aha-момент Section -->
+  <section class="py-20 px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          Через 30 секунд ты уже звонишь
+        </h2>
+        <p class="text-xl text-gray-600">Прожми свой aha-момент</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+          <div class="w-12 h-12 bg-green-100 rounded-xl flex items-center justify-center mb-4">
+            <span class="text-2xl">🎯</span>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Способ 1: Тестовый звонок</h3>
+          <p class="text-gray-600">Позвони на бесплатную горячую линию Сбербанка 8-800-555-55-50 и убедись, что связь работает идеально.</p>
+        </div>
+
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-100">
+          <div class="w-12 h-12 bg-blue-100 rounded-xl flex items-center justify-center mb-4">
+            <span class="text-2xl">💬</span>
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Способ 2: Получи SMS</h3>
+          <p class="text-gray-600">Получи виртуальный +7 номер и прими тестовый SMS-код — увидишь, как быстро приходят сообщения.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ценности Section -->
+  <section id="features" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          Всё, что нужно для связи с Россией
+        </h2>
+        <p class="text-xl text-gray-600">В одном месте, без головной боли</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Ценность 1 -->
+        <div class="bg-gradient-to-br from-indigo-50 to-white rounded-2xl p-6 border border-indigo-100">
+          <div class="w-14 h-14 bg-indigo-600 rounded-2xl flex items-center justify-center mb-4 shadow-lg shadow-indigo-200">
+            <span class="text-2xl">🏦</span>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Звонки в банки</h3>
+          <p class="text-gray-600 text-sm">Разблокируй карту, подтверди операцию, реши вопрос со счётом — один звонок вместо дней ожидания.</p>
+        </div>
+
+        <!-- Ценность 2 -->
+        <div class="bg-gradient-to-br from-green-50 to-white rounded-2xl p-6 border border-green-100">
+          <div class="w-14 h-14 bg-green-600 rounded-2xl flex items-center justify-center mb-4 shadow-lg shadow-green-200">
+            <span class="text-2xl">🔐</span>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">SMS для 2FA</h3>
+          <p class="text-gray-600 text-sm">Виртуальный +7 номер для SMS-кодов от Сбербанка, Тинькофф, ВТБ и Госуслуг.</p>
+        </div>
+
+        <!-- Ценность 3 -->
+        <div class="bg-gradient-to-br from-orange-50 to-white rounded-2xl p-6 border border-orange-100">
+          <div class="w-14 h-14 bg-orange-500 rounded-2xl flex items-center justify-center mb-4 shadow-lg shadow-orange-200">
+            <span class="text-2xl">👵</span>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Звонки семье</h3>
+          <p class="text-gray-600 text-sm">Стабильная связь с бабушкой на стационарный телефон — без обрывов и переподключений.</p>
+        </div>
+
+        <!-- Ценность 4 -->
+        <div class="bg-gradient-to-br from-purple-50 to-white rounded-2xl p-6 border border-purple-100">
+          <div class="w-14 h-14 bg-purple-600 rounded-2xl flex items-center justify-center mb-4 shadow-lg shadow-purple-200">
+            <span class="text-2xl">📝</span>
+          </div>
+          <h3 class="text-lg font-semibold text-gray-900 mb-2">Запись + расшифровка</h3>
+          <p class="text-gray-600 text-sm">AI-транскрипция звонков в банк — сохрани, что тебе обещали оператор.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Узнаёшь себя? Section -->
+  <section class="py-20 px-6 bg-gray-900 text-white">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+          Узнаёшь себя?
+        </h2>
+        <p class="text-xl text-gray-400">Если хотя бы одно — это про тебя</p>
+      </div>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <!-- Триггеры и эмоции -->
+        <div class="space-y-4">
+          <div class="bg-gray-800 rounded-xl p-5 border border-gray-700">
+            <p class="text-gray-300">😤 <span class="text-white font-medium">Тинькофф заблокировал карту</span>, а позвонить на горячую линию не можешь — нужен российский номер</p>
+          </div>
+          <div class="bg-gray-800 rounded-xl p-5 border border-gray-700">
+            <p class="text-gray-300">😰 <span class="text-white font-medium">SMS-код для входа в Госуслуги</span> уходит на старую SIM, которая не работает за границей</p>
+          </div>
+          <div class="bg-gray-800 rounded-xl p-5 border border-gray-700">
+            <p class="text-gray-300">😢 <span class="text-white font-medium">Бабушка одна</span>, у неё только стационарный телефон, а Skype работает через раз</p>
+          </div>
+        </div>
+
+        <div class="space-y-4">
+          <div class="bg-gray-800 rounded-xl p-5 border border-gray-700">
+            <p class="text-gray-300">🤯 <span class="text-white font-medium">Потратил 3 дня</span>, чтобы найти знакомого в Москве и попросить позвонить в банк за тебя</p>
+          </div>
+          <div class="bg-gray-800 rounded-xl p-5 border border-gray-700">
+            <p class="text-gray-300">💸 <span class="text-white font-medium">Роуминг $150/месяц</span> за SIM-карту, которой пользуешься 2 раза в месяц</p>
+          </div>
+          <div class="bg-gray-800 rounded-xl p-5 border border-gray-700">
+            <p class="text-gray-300">😓 <span class="text-white font-medium">Арендаторы в Москве</span> не платят, а связаться с управляющей компанией — целый квест</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Как это работает Section -->
+  <section class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          Как ты решишь свою проблему
+        </h2>
+        <p class="text-xl text-gray-600">Три простых шага — и ты на связи</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold text-indigo-600">1</div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Открой сайт</h3>
+          <p class="text-gray-600">Никакой установки. Работает в любом браузере на компьютере или телефоне.</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold text-indigo-600">2</div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Введи номер</h3>
+          <p class="text-gray-600">Любой российский номер: мобильный, городской, 8-800. Качество как у обычного телефона.</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-16 h-16 bg-indigo-100 rounded-full flex items-center justify-center mx-auto mb-6 text-2xl font-bold text-indigo-600">3</div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-3">Звони!</h3>
+          <p class="text-gray-600">Первые 5 минут бесплатно. Убедись, что всё работает, потом выбери тариф.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Точка Б: Эмоции и результат -->
+  <section class="py-20 px-6 bg-gradient-to-b from-indigo-600 to-indigo-800 text-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">
+        Представь: все проблемы решены
+      </h2>
+      <p class="text-xl text-indigo-200 mb-12">Как изменится твоя жизнь с Babushka Phone</p>
+
+      <div class="grid md:grid-cols-3 gap-8 mb-12">
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-white/20">
+          <span class="text-4xl mb-4 block">😌</span>
+          <p class="text-lg font-medium">Спокойствие</p>
+          <p class="text-indigo-200 text-sm mt-2">Ты знаешь, что в любой момент можешь позвонить в банк и решить вопрос</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-white/20">
+          <span class="text-4xl mb-4 block">🤗</span>
+          <p class="text-lg font-medium">Близость с семьёй</p>
+          <p class="text-indigo-200 text-sm mt-2">Бабушка слышит твой голос каждую неделю, а не раз в месяц</p>
+        </div>
+
+        <div class="bg-white/10 backdrop-blur rounded-2xl p-6 border border-white/20">
+          <span class="text-4xl mb-4 block">💪</span>
+          <p class="text-lg font-medium">Контроль</p>
+          <p class="text-indigo-200 text-sm mt-2">Твои дела в России под контролем — банки, аренда, документы</p>
+        </div>
+      </div>
+
+      <div class="inline-flex items-center gap-4 bg-white/10 backdrop-blur rounded-full px-6 py-3 border border-white/20">
+        <span class="text-sm text-indigo-200">Ты сэкономишь</span>
+        <span class="text-2xl font-bold">5-10 часов</span>
+        <span class="text-sm text-indigo-200">в месяц на "российские вопросы"</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section id="pricing" class="py-20 px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-16">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          Простые и честные цены
+        </h2>
+        <p class="text-xl text-gray-600">Роуминг стоит $150/месяц. У нас — от $4</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+        <!-- Pay as you go -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-200">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Pay-as-you-go</h3>
+          <p class="text-gray-500 text-sm mb-6">Для редких звонков</p>
+          <div class="mb-6">
+            <span class="text-4xl font-bold text-gray-900">₽4</span>
+            <span class="text-gray-500">/минута</span>
+          </div>
+          <ul class="space-y-3 mb-8 text-sm text-gray-600">
+            <li class="flex items-center gap-2">
+              <span class="text-green-500">✓</span> Звонки на любые номера РФ
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-green-500">✓</span> Платишь только за разговоры
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-green-500">✓</span> 5 минут бесплатно на старте
+            </li>
+          </ul>
+          <button class="w-full py-3 rounded-xl border-2 border-gray-200 text-gray-700 font-medium hover:border-indigo-600 hover:text-indigo-600 transition">
+            Начать бесплатно
+          </button>
+        </div>
+
+        <!-- Bundle - рекомендуемый -->
+        <div class="bg-white rounded-2xl p-8 shadow-xl border-2 border-indigo-600 relative">
+          <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-indigo-600 text-white px-4 py-1 rounded-full text-sm font-medium">
+            Популярный выбор
+          </div>
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Bundle</h3>
+          <p class="text-gray-500 text-sm mb-6">Всё включено</p>
+          <div class="mb-6">
+            <span class="text-4xl font-bold text-gray-900">$39</span>
+            <span class="text-gray-500">/месяц</span>
+          </div>
+          <ul class="space-y-3 mb-8 text-sm text-gray-600">
+            <li class="flex items-center gap-2">
+              <span class="text-green-500">✓</span> <strong>100 минут</strong> звонков
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-green-500">✓</span> <strong>Виртуальный +7 номер</strong> для SMS
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-green-500">✓</span> Запись и расшифровка звонков
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-green-500">✓</span> Приоритетная поддержка
+            </li>
+          </ul>
+          <button class="w-full py-3 rounded-xl bg-indigo-600 text-white font-medium hover:bg-indigo-700 transition shadow-lg shadow-indigo-200">
+            Выбрать Bundle
+          </button>
+        </div>
+
+        <!-- Только номер -->
+        <div class="bg-white rounded-2xl p-8 shadow-sm border border-gray-200">
+          <h3 class="text-xl font-semibold text-gray-900 mb-2">Только номер</h3>
+          <p class="text-gray-500 text-sm mb-6">Для SMS-кодов 2FA</p>
+          <div class="mb-6">
+            <span class="text-4xl font-bold text-gray-900">$15</span>
+            <span class="text-gray-500">/месяц</span>
+          </div>
+          <ul class="space-y-3 mb-8 text-sm text-gray-600">
+            <li class="flex items-center gap-2">
+              <span class="text-green-500">✓</span> Виртуальный +7 номер
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-green-500">✓</span> Приём SMS от банков
+            </li>
+            <li class="flex items-center gap-2">
+              <span class="text-green-500">✓</span> SMS на email и в личный кабинет
+            </li>
+          </ul>
+          <button class="w-full py-3 rounded-xl border-2 border-gray-200 text-gray-700 font-medium hover:border-indigo-600 hover:text-indigo-600 transition">
+            Получить номер
+          </button>
+        </div>
+      </div>
+
+      <!-- Способы оплаты -->
+      <div class="text-center mt-12">
+        <p class="text-gray-500 text-sm mb-4">Способы оплаты</p>
+        <div class="flex justify-center items-center gap-6 text-gray-400">
+          <span class="text-2xl" title="Visa/Mastercard">💳</span>
+          <span class="text-2xl" title="Bitcoin">₿</span>
+          <span class="font-medium">Wise</span>
+          <span class="font-medium">Revolut</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Снижаем барьеры Section -->
+  <section class="py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          Мы убрали все барьеры
+        </h2>
+        <p class="text-xl text-gray-600">Частые вопросы и сомнения</p>
+      </div>
+
+      <div class="space-y-4" id="faq">
+        <div class="bg-gray-50 rounded-xl p-6">
+          <h3 class="font-semibold text-gray-900 mb-2">😟 "А что если качество связи будет плохим?"</h3>
+          <p class="text-gray-600">Мы используем WebRTC — ту же технологию, что и Google Meet. Качество как у обычного телефона. Плюс, первые 5 минут бесплатно — убедись сам.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-6">
+          <h3 class="font-semibold text-gray-900 mb-2">🔒 "Безопасно ли это? Мои данные под защитой?"</h3>
+          <p class="text-gray-600">End-to-end шифрование, серверы вне юрисдикции РФ. Можно работать анонимно — мы не требуем привязку к имени.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-6">
+          <h3 class="font-semibold text-gray-900 mb-2">💳 "У меня нет карты для оплаты западных сервисов"</h3>
+          <p class="text-gray-600">Принимаем криптовалюту (Bitcoin, ETH), Wise, Revolut. Найдём способ, который тебе подходит.</p>
+        </div>
+
+        <div class="bg-gray-50 rounded-xl p-6">
+          <h3 class="font-semibold text-gray-900 mb-2">📱 "Банки распознают виртуальный номер?"</h3>
+          <p class="text-gray-600">Наши +7 номера — настоящие российские номера мобильных операторов. Работают с Сбербанком, Тинькофф, ВТБ, Альфой и Госуслугами.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Увольняем конкурентов Section -->
+  <section class="py-20 px-6 bg-gray-50">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center mb-12">
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+          Почему не другие решения?
+        </h2>
+        <p class="text-xl text-gray-600">Сравним честно</p>
+      </div>
+
+      <div class="overflow-x-auto">
+        <table class="w-full bg-white rounded-2xl shadow-sm border border-gray-200">
+          <thead>
+            <tr class="border-b border-gray-200">
+              <th class="px-6 py-4 text-left text-gray-500 font-medium"></th>
+              <th class="px-6 py-4 text-center bg-indigo-50 rounded-t-xl">
+                <span class="text-indigo-600 font-bold">Babushka Phone</span>
+              </th>
+              <th class="px-6 py-4 text-center text-gray-500 font-medium">Роуминг</th>
+              <th class="px-6 py-4 text-center text-gray-500 font-medium">Skype</th>
+              <th class="px-6 py-4 text-center text-gray-500 font-medium">Просить друзей</th>
+            </tr>
+          </thead>
+          <tbody class="text-sm">
+            <tr class="border-b border-gray-100">
+              <td class="px-6 py-4 text-gray-700">Стоимость/месяц</td>
+              <td class="px-6 py-4 text-center bg-indigo-50 font-semibold text-indigo-600">$39</td>
+              <td class="px-6 py-4 text-center text-gray-500">$150-300</td>
+              <td class="px-6 py-4 text-center text-gray-500">$10 + нестабильно</td>
+              <td class="px-6 py-4 text-center text-gray-500">Бесплатно (но неудобно)</td>
+            </tr>
+            <tr class="border-b border-gray-100">
+              <td class="px-6 py-4 text-gray-700">Приём SMS банков</td>
+              <td class="px-6 py-4 text-center bg-indigo-50"><span class="text-green-500 text-lg">✓</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-green-500 text-lg">✓</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-red-400 text-lg">✗</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-red-400 text-lg">✗</span></td>
+            </tr>
+            <tr class="border-b border-gray-100">
+              <td class="px-6 py-4 text-gray-700">Звонки на стационарные</td>
+              <td class="px-6 py-4 text-center bg-indigo-50"><span class="text-green-500 text-lg">✓</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-green-500 text-lg">✓</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-orange-400 text-lg">~</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-red-400 text-lg">✗</span></td>
+            </tr>
+            <tr class="border-b border-gray-100">
+              <td class="px-6 py-4 text-gray-700">Стабильность связи</td>
+              <td class="px-6 py-4 text-center bg-indigo-50"><span class="text-green-500 text-lg">✓</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-green-500 text-lg">✓</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-red-400 text-lg">✗</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-orange-400 text-lg">~</span></td>
+            </tr>
+            <tr>
+              <td class="px-6 py-4 text-gray-700">Не нужно просить/ждать</td>
+              <td class="px-6 py-4 text-center bg-indigo-50 rounded-b-xl"><span class="text-green-500 text-lg">✓</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-green-500 text-lg">✓</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-green-500 text-lg">✓</span></td>
+              <td class="px-6 py-4 text-center"><span class="text-red-400 text-lg">✗</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="py-20 px-6 bg-gradient-to-b from-white to-indigo-50">
+    <div class="max-w-3xl mx-auto text-center">
+      <h2 class="text-3xl md:text-4xl font-bold text-gray-900 mb-6">
+        Перестань мучиться.<br>Начни звонить.
+      </h2>
+      <p class="text-xl text-gray-600 mb-8">
+        5 минут бесплатно. Без регистрации. Без карты.
+      </p>
+
+      <div class="bg-white rounded-2xl shadow-2xl shadow-indigo-100 p-8 max-w-xl mx-auto border border-gray-100">
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input
+            type="tel"
+            placeholder="+7 (___) ___-__-__"
+            class="flex-1 px-5 py-4 rounded-xl border border-gray-200 text-lg focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:border-transparent"
+          >
+          <button class="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-indigo-700 transition shadow-lg shadow-indigo-200 whitespace-nowrap">
+            Позвонить бесплатно
+          </button>
+        </div>
+      </div>
+
+      <p class="text-gray-500 text-sm mt-6">
+        Уже более 1,000 эмигрантов решили свои проблемы с Babushka Phone
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="py-12 px-6 bg-gray-900 text-gray-400">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6">
+        <div class="flex items-center gap-2">
+          <span class="text-2xl">📞</span>
+          <span class="font-bold text-xl text-white">Babushka Phone</span>
+        </div>
+
+        <div class="flex items-center gap-6 text-sm">
+          <a href="#" class="hover:text-white transition">Политика конфиденциальности</a>
+          <a href="#" class="hover:text-white transition">Условия использования</a>
+          <a href="#" class="hover:text-white transition">Поддержка</a>
+        </div>
+
+        <div class="text-sm">
+          © 2024 Babushka Phone
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
